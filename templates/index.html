@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spam Classifier</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+    <h1>📩 Spam vs Ham Classifier</h1>
+    <form action="/predict" method="post">
+        <textarea name="message" rows="5" cols="50" placeholder="Enter your SMS/email here..."></textarea><br><br>
+        <button type="submit">Check</button>
+    </form>
+    <h2>{{ prediction_text }}</h2>
+</body>
+</html>
